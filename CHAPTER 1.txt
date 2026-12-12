@@ -1,0 +1,345 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyO91EBz0pU3fBI3WfJKUzIu",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/yenathalaseetha2-alt/PYTHON-PRACTICE-SETS/blob/main/CHAPTER%201\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "\n",
+        "\n",
+        "1.   List item\n",
+        "2.   List item\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "MC1z4CDOZz1h"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "aSl7Fd9qbdM3"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "1.Use RPL and print the table of 5 using it"
+      ],
+      "metadata": {
+        "id": "dqz7UTw8b6k_"
+      }
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "9aIPLBlwV7xj",
+        "outputId": "ccca5ff4-a7a4-4773-c748-565c11cdcd5f"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "5*1=5\n",
+            "5*2=10\n",
+            "5*3=15\n",
+            "5*4=20\n",
+            "5*5=25\n",
+            "5*6=30\n",
+            "5*7=35\n",
+            "5*8=40\n",
+            "5*9=45\n",
+            "5*10=50\n"
+          ]
+        }
+      ],
+      "source": [
+        "for i in range(1,11):\n",
+        "  print(f\"5*{i}={5*i}\")\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "2.Install an external module and use it to perform an operation of your interst"
+      ],
+      "metadata": {
+        "id": "zgZnSxlKbl1X"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "pip install art"
+      ],
+      "metadata": {
+        "id": "A_MkDDA-ce-a",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "bf2abf76-1857-4d2a-fd2c-a0aacd447cc8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Collecting art\n",
+            "  Downloading art-6.5-py3-none-any.whl.metadata (72 kB)\n",
+            "Downloading art-6.5-py3-none-any.whl (610 kB)\n",
+            "\u001b[2K   \u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m610.4/610.4 kB\u001b[0m \u001b[31m15.7 MB/s\u001b[0m  \u001b[33m0:00:00\u001b[0m\n",
+            "\u001b[?25hInstalling collected packages: art\n",
+            "Successfully installed art-6.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import art"
+      ],
+      "metadata": {
+        "id": "sujwpdF1YvKo"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "art.tprint(\"Hello\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "erN2P0-aY0ZP",
+        "outputId": "13453636-1f52-4b4a-fcf1-f43143fd715d"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            " _   _        _  _        \n",
+            "| | | |  ___ | || |  ___  \n",
+            "| |_| | / _ \\| || | / _ \\ \n",
+            "|  _  ||  __/| || || (_) |\n",
+            "|_| |_| \\___||_||_| \\___/ \n",
+            "                          \n",
+            "\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "1.write a program to print twinkle twinkle little star poem in python"
+      ],
+      "metadata": {
+        "id": "k3Q1oreDcFqQ"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Twinkle, twinkle, little star,\")\n",
+        "print(\"How I wonder what you are!\")\n",
+        "print(\"Up above the world so high,\")\n",
+        "print(\"Like a diamond in the sky.\")\n",
+        "print(\"Twinkle, twinkle, little star,\")\n",
+        "print(\"How I wonder what you are!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pj6eifqFalX3",
+        "outputId": "58eaafe3-a1c0-4183-f4b3-e3fb9fd3b651"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Twinkle, twinkle, little star,\n",
+            "How I wonder what you are!\n",
+            "Up above the world so high,\n",
+            "Like a diamond in the sky.\n",
+            "Twinkle, twinkle, little star,\n",
+            "How I wonder what you are!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "zdlV3D4Pc8KX"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "                                                                                                                                                                                                                        "
+      ],
+      "metadata": {
+        "id": "w7kFkx0Cc_i3"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "4.Write a python program to print the contents of the directory using os module search online for the function which does that"
+      ],
+      "metadata": {
+        "id": "YHW88cvmdTO-"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import os\n",
+        "\n",
+        "\n",
+        "contents = os.listdir()\n",
+        "\n",
+        "print(\"Contents of the directory:\")\n",
+        "for item in contents:\n",
+        "    print(item)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Co7IjI6shUW5",
+        "outputId": "0b7f8ec3-93c0-49cf-96c7-802050f3fd39"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Contents of the directory:\n",
+            ".config\n",
+            "sample_data\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Display a welcome message\n",
+        "print(\"Hello, World!\")\n",
+        "\n",
+        "# Store a number in a variable\n",
+        "num = 10\n",
+        "\n",
+        "# Display the value of the variable\n",
+        "print(num)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "wYy5TvfQhlkf",
+        "outputId": "6389ec47-7114-4289-a2be-7486ee9c1486"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello, World!\n",
+            "10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "PqF-DVmzbZnf",
+        "outputId": "70a11f3d-18b7-46fc-8e27-047ac929f517"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Contents of the directory:\n",
+            ".config\n",
+            "sample_data\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "S30WrDW6c-ZX",
+        "outputId": "b80a5d10-bb60-44a9-9d07-20f5db0fc400"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Contents of the directory:\n",
+            ".config\n",
+            "sample_data\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
